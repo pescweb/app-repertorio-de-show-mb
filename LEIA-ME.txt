@@ -1,0 +1,19 @@
+REPERTÓRIO MB — GERAR O APK (Android)
+
+OPÇÃO A — Pelo GitHub (não precisa instalar nada no PC)
+1. Crie um repositório no GitHub e envie TODO o conteúdo desta pasta (inclusive .github).
+2. Aba "Actions" > "Gerar APK" > "Run workflow".
+3. Quando terminar (uns 5-8 min), abra a execução e baixe "repertorio-mb-apk" (ZIP com app-debug.apk).
+
+OPÇÃO B — No seu PC
+1. Instale Node.js 20, JDK 17 e Android Studio (ele instala o Android SDK).
+2. Nesta pasta:  npm install   e depois   node build-apk.js
+3. O APK fica em android/app/build/outputs/apk/debug/app-debug.apk
+
+INSTALAR NO TABLET
+- Copie o app-debug.apk para o tablet (cabo, WhatsApp, Drive...).
+- Abra o arquivo e permita "Instalar apps desconhecidos" quando o Android pedir.
+- Na 1ª vez, o afinador pede permissão do microfone: toque em Permitir.
+
+PARA ATUALIZAR O APP: troque www/index.html e gere o APK de novo.
+O app usa os arquivos locais (funciona 100% offline) e não depende do Chrome.
